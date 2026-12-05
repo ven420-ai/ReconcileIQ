@@ -1,14 +1,27 @@
-#!/usr/bin/env python3
-"""Problem A - record linkage (matcher.py) between register_a.csv and register_b.csv.
 
-Writes matches.csv (NO header, two columns: A id, B id). One A record may match
-several B records (and vice-versa) because the registers contain duplicates.
+"""
+Matches company records between two datasets using:
+- Company name normalization
+- Candidate generation
+- Multi-attribute similarity scoring
+- Matching decision rules
+
+Input:
+    register_a.csv
+    register_b.csv
+
+Output:
+    matches.csv
 
 Usage:
-    python matcher.py data/register_a.csv data/register_b.csv matches.csv
-    python matcher.py data/register_a.csv data/register_b.csv matches.csv --eval   # fast score only
-Only the Python standard library is needed.
+    python src/matcher.py register_a.csv register_b.csv matches.csv
+
+Output format:
+    Two columns: a_record_id, b_record_id
+    No header row.
+    Multiple matches per record are supported.
 """
+
 import argparse
 import csv
 import re
