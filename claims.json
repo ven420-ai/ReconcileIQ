@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9706,
+  "expected_recall": 0.9412,
+  "expected_f1": 0.9557,
+  "how_you_measured": "Measured against sample_key.csv: 1552 correct predictions, 1599 predicted pairs, and 1649 known positive pairs. Precision: 97.06%, Recall: 94.12%, F1: 95.57%. Full dataset runtime: 7.56 seconds."
+}
